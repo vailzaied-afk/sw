@@ -2,16 +2,13 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Задание 1");
         int clientOS = 1;
-        switch (clientOS) {
-            case 0:
-                System.out.println("Установите версию приложения для iOS по ссылке");
-                break;
-            case 1:
-                System.out.println("Установите версию приложения для Android по ссылке");
-                break;
-            default:
-                System.out.println("Доступно только для iOS и Android");
-                break;
+        if (clientOS > 1) {
+            System.out.println("Доступно только для iOS и Android");
+        }
+        if (clientOS == 0) {
+            System.out.println("Установите версию приложения для iOS по ссылке");
+        } else if (clientOS == 1) {
+            System.out.println("Установите версию приложения для Android по ссылке");
 
         }
         System.out.println("Задание 2");
@@ -19,23 +16,25 @@ public class Main {
         int clientDeviceYear = 2016;
         int oS = 0;
 
-        switch (oS) {
-            case 0 -> {
-                if (clientDeviceYear < 2015) {
-                    System.out.println("Установите облегченную версию приложения для iOS по ссылке");
-                } else {
-                    System.out.println("Установите версию приложения для iOS по ссылке");
-                }
+        if (oS == 0) {
+            // Логика для iOS
+            if (clientDeviceYear < 2015) {
+                System.out.println("Установите облегченную версию приложения для iOS по ссылке");
+            } else {
+                System.out.println("Установите версию приложения для iOS по ссылке");
             }
-            case 1 -> {
-                if (clientDeviceYear < 2015) {
-                    System.out.println("Установите облегченную версию приложения для Android по ссылке");
-                } else {
-                    System.out.println("Установите версию приложения для Android по ссылке");
-                }
+        } else if (oS == 1) {
+
+            if (clientDeviceYear < 2015) {
+                System.out.println("Установите облегченную версию приложения для Android по ссылке");
+            } else {
+                System.out.println("Установите версию приложения для Android по ссылке");
             }
-            default -> System.out.println("Доступно только для iOS и Android");
+        } else {
+
+            System.out.println("Доступно только для iOS и Android");
         }
+
         System.out.println("Задание 3");
 
         int year = 2024;
@@ -49,15 +48,17 @@ public class Main {
         }
         System.out.println("Задание 4");
 
-        Integer deliveryDistance = 15;
-        int day = 1;
+        int deliveryDistance = 15;
+        int deliveryDays = 1;
 
-
-        switch (deliveryDistance) {
-            case Integer d when d < 20 -> System.out.println("Потребуется дней: " + day);
-            case Integer d when d >= 20 && d <= 60 -> System.out.println("Потребуется дней: " + (day + 1));
-            case Integer d when d > 60 && d <= 100 -> System.out.println("Потребуется дней: " + (day + 2));
-            default -> System.out.println("На такое расстояние не возим");
+        if (deliveryDistance < 20) {
+            System.out.println("Потребуется дней: " + deliveryDays);
+        } else if (deliveryDistance >= 20 && deliveryDistance <= 60) {
+            System.out.println("Потребуется дней: " + (deliveryDays + 1));
+        } else if (deliveryDistance > 60 && deliveryDistance <= 100) {
+            System.out.println("Потребуется дней: " + (deliveryDays + 2));
+        } else {
+            System.out.println("На такое расстояние не возим");
         }
         System.out.println("Задание 5");
         int monthNumber = 5;
