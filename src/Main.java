@@ -17,7 +17,7 @@ public class Main {
         int oS = 0;
 
         if (oS == 0) {
-            // Логика для iOS
+
             if (clientDeviceYear < 2015) {
                 System.out.println("Установите облегченную версию приложения для iOS по ссылке");
             } else {
