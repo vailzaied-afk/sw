@@ -18,18 +18,15 @@ public class Main {
         String platform = "";
 
         String version = (clientDeviceYear < 2015) ? "облегченную версию " : "версию ";
-        if (oS==0){
+        if (oS == 0) {
             platform = "iOS";
-        }else if (oS==1){
+        } else if (oS == 1) {
             platform = "Android";
 
         } else {
             System.out.println("Доступно только для iOS и Android");
         }
-        System.out.println("Установите " + version + "приложения для " +  platform + " по ссылке");
-
-
-
+        System.out.println("Установите " + version + "приложения для " + platform + " по ссылке");
 
 
         System.out.println("Задание 3");
