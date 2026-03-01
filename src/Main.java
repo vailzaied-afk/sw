@@ -13,27 +13,27 @@ public class Main {
         }
         System.out.println("Задание 2");
 
-        int clientDeviceYear = 2016;
+        int clientDeviceYear = 2014;
         int oS = 0;
 
-        if (oS == 0) {
 
-            if (clientDeviceYear < 2015) {
-                System.out.println("Установите облегченную версию приложения для iOS по ссылке");
-            } else {
-                System.out.println("Установите версию приложения для iOS по ссылке");
-            }
-        } else if (oS == 1) {
-
-            if (clientDeviceYear < 2015) {
-                System.out.println("Установите облегченную версию приложения для Android по ссылке");
-            } else {
-                System.out.println("Установите версию приложения для Android по ссылке");
-            }
-        } else {
-
+        if (oS > 2) {
             System.out.println("Доступно только для iOS и Android");
         }
+
+        if (clientDeviceYear < 2015 && oS == 0) {
+            System.out.println("Установите облегченную версию приложения для iOS по ссылке");
+        } else if (oS == 0) {
+            System.out.println("Установите версию приложения для iOS по ссылке");
+        }
+
+
+        if (clientDeviceYear < 2015 && oS == 1) {
+            System.out.println("Установите облегченную версию приложения для Android по ссылке");
+        } else if (oS == 1) {
+            System.out.println("Установите версию приложения для Android по ссылке");
+        }
+
 
         System.out.println("Задание 3");
 
